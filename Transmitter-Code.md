@@ -17,21 +17,30 @@ int watersensor = A0;
 dht DHT;
 
 void setup() {
+
   radio.begin();
+
   radio.openWritingPipe(address);
+
   radio.setPALevel(RF24_PA_MIN);
+
   radio.stopListening();
 }
 
 void loop() {
   
   int chk = DHT.read11(DHT11_PIN);
+
   int temperature = DHT.temperature;
+
   int  humidity = DHT.humidity; 
 
    values[0] = temperature;
+
    values[1] = humidity;
+
    values[2] = analogRead(watersensor);
+
    
   radio.write(&values, sizeof(values));
  
