@@ -10,5 +10,9 @@
 * NRF24L01 chip (2)
 * Wires 
 
+# Added Values
+
+ I looked at all of the references I have listed in a separate file and learned how each of the parts work separately and then referencing all of their codes created receiver and transmitter files. The code is adapted from each part but all together new. 
+
 
 
