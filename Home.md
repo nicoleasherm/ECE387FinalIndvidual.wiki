@@ -1,6 +1,10 @@
 # Introduction
  This project is designed to be a weather system for a boat. On the boat would be the water sensor and humidity/ temperature detector which also would contain the Arduino and NRF24L01 transmitter. On land would be the LCD screen displaying the water level, temperature, and humidity perfect. This would be helpful because the user would not need to go outside on water to learn all of this. Also if the boat is on the water and someone not on the boat would like to know this information the information would be available for them. 
 
+# Description 
+
+Attached to one of the Arduino's is the NRF24L01 chip, water sensor and the DHT11 sensor. The water sensor reads if any water is on it, while the DHT11 sensor detects the temperature (in celsius) and the percent of humidity that is in the air. This data then gets transmitted through the NRF24L01 chip to the other Arduino which contains an NRF24L01 chip being used as a receiver and an LCD screen which displays this data. The data is constantly being read and is updated on the screen every 3 seconds. 
+
 # Parts
 * Arduino Uno (2)
 * Breadboard (2)
